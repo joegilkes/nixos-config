@@ -38,6 +38,7 @@ in
       lshw
       util-linux
       npins
+      nix-shell-pinned
       update
     ] ++ ( if gpuType == "amd" then [ btop-rocm ] else [ btop ] );
   };
