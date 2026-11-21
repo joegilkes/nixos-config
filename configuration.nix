@@ -26,6 +26,7 @@ let
     wallpapers = final.callPackage ./packages/wallpapers { };
     ffbtools = final.callPackage ./packages/ffbtools.nix { };
     ffbwrap = final.callPackage ./packages/ffbwrap.nix { };
+    kyber-linuxport-unofficial = final.callPackage ./packages/kyber-linuxport-unofficial.nix { };
     sunshinectl = final.callPackage ./packages/sunshinectl.nix { };
     update = final.callPackage ./packages/update.nix { };
     vortex-umu = final.callPackage ./packages/vortex-umu.nix { };

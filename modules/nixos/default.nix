@@ -25,6 +25,7 @@
     ./apps/jellyfin-media-player.nix
     ./apps/keymapp.nix
     ./apps/kodi.nix
+    ./apps/kyber-linuxport-unofficial.nix
     ./apps/lutris.nix
     ./apps/mangohud.nix
     ./apps/microsoft-edge.nix

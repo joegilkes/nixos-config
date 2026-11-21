@@ -17,6 +17,7 @@ in
       bs-manager = enabled;
       gamemode = enabled;
       heroic-launcher = enabled;
+      kyber-linuxport-unofficial = enabled;
       lutris = enabled;
       mangohud = enabled;
       oversteer = enabled;
