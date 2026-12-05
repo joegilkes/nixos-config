@@ -5,12 +5,11 @@
 
 let
   pname = "kyber-linuxport-unofficial";
-  version = "7.0.5-beta10"; # Check GitHub releases for the latest tag
+  version = "7.0.6-beta10"; # Check GitHub releases for the latest tag
 
   src = fetchurl {
     url = "https://github.com/simonlinuxcraft/kyber-linuxport-unofficial/releases/download/v${version}/KyberLinuxPort-x86_64.AppImage";
-    # Replace this dummy hash with the actual hash after your first build attempt
-    hash = "sha256-p3FAwKQObEsy+9/BrUCRFnIiC8d0xbxdr3YNhoaBNcM=";
+    hash = "sha256-UOnI8S/JOZhw64GuZ/u4sRvxvo4YBofz5ygCaUJZDJU=";
   };
 
   appimageContents = appimageTools.extract {
@@ -33,6 +32,9 @@ appimageTools.wrapType2 {
     gst_all_1.gst-libav
     zenity
     gamemode
+    gamemode.lib
+    python3
+    umu-launcher
 
     # curl
     # ffmpeg
