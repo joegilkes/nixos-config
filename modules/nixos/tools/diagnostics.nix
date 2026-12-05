@@ -6,11 +6,9 @@ with (import ../../../lib/module-helpers.nix { inherit lib; });
 let 
   cfg = config.programs.diagnostics;
   amdPkgs = with pkgs; [ 
-    nvtopPackages.amd
     radeontop
     radeon-profile
   ];
-  nvidiaPkgs = with pkgs; [ nvtop ];
 in
 {
   options.programs.diagnostics = with types; {
@@ -24,6 +22,7 @@ in
       mesa-demos
       pciutils
       inxi
-    ] ++ optionals (cfg.gpuType == "amd") amdPkgs ++ optionals (cfg.gpuType == "nvidia") nvidiaPkgs;
+      nvtop
+    ] ++ optionals (cfg.gpuType == "amd") amdPkgs;
   };
 }

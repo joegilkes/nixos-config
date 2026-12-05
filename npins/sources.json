@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
-      "url": "https://github.com/ryantm/agenix/archive/5e5b88a0c8e56f291a108c2fe9934054d9745b2e.tar.gz",
-      "hash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U="
+      "revision": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
+      "url": "https://github.com/ryantm/agenix/archive/60b6a60f2503f93d131b74c2f7f8600dc6ffbb28.tar.gz",
+      "hash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk="
     },
     "home-manager": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "c216bf5a1f173b0481bd5c8c489ebe5595ecc68c",
-      "url": "https://github.com/nix-community/home-manager/archive/c216bf5a1f173b0481bd5c8c489ebe5595ecc68c.tar.gz",
-      "hash": "sha256-/0tELNnhdSnP+bHSdWiEe6KpfSwi6WrTnT9cm/jNkjA="
+      "revision": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+      "url": "https://github.com/nix-community/home-manager/archive/40c962e04f1b4b9cc9d3c2cbffd353671569e064.tar.gz",
+      "hash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA="
     },
     "master": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "be802a21090159f9f7a006d66eb3c1af08641abb",
-      "url": "https://github.com/nixos/nixpkgs/archive/be802a21090159f9f7a006d66eb3c1af08641abb.tar.gz",
-      "hash": "sha256-NeFyS7vF27VgS1Hk/qlGn9E2gEUAwX1g4hSdFB3mSks="
+      "revision": "187412edcb73a158dfdd73e2693bb9137754277c",
+      "url": "https://github.com/nixos/nixpkgs/archive/187412edcb73a158dfdd73e2693bb9137754277c.tar.gz",
+      "hash": "sha256-qUs9keywkIe50fo22nZVTml+f1K9CP4IaoGfNA4jLso="
     },
     "musnix": {
       "type": "Git",
@@ -48,9 +48,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6e86730c235db14e8cac6605dfc33f300ce9105e",
-      "url": "https://github.com/musnix/musnix/archive/6e86730c235db14e8cac6605dfc33f300ce9105e.tar.gz",
-      "hash": "sha256-A4dB6Yv1Q3ygHgYWefX2DLdbELN//mB+PbCxRMdjTeg="
+      "revision": "bd08173d4865aacb19f131bcdd6e159b1975716b",
+      "url": "https://github.com/musnix/musnix/archive/bd08173d4865aacb19f131bcdd6e159b1975716b.tar.gz",
+      "hash": "sha256-q2EkieIm+aIHSPPFAoTdWichIOdN6XBlxJ/HY+cBuRA="
     },
     "nix-gaming": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "9e7de3651cda3b67fd43d16b5b584bee174c1597",
-      "url": "https://github.com/fufexan/nix-gaming/archive/9e7de3651cda3b67fd43d16b5b584bee174c1597.tar.gz",
-      "hash": "sha256-VbsfLbMg3zXKHCqxIeH5QKrybsHV0poTVWTs3vmkSJE="
+      "revision": "fa9ae40c324bc024e75951002c38d7d20c3f35fe",
+      "url": "https://github.com/fufexan/nix-gaming/archive/fa9ae40c324bc024e75951002c38d7d20c3f35fe.tar.gz",
+      "hash": "sha256-Zk1LSe1WEHgtem2vpzKxRkw0w8KAtN96fycrTDlN+4E="
     },
     "nix-index-database": {
       "type": "Git",
@@ -74,9 +74,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "93696586f3463024cceb089353539be95a38ae2b",
-      "url": "https://github.com/Mic92/nix-index-database/archive/93696586f3463024cceb089353539be95a38ae2b.tar.gz",
-      "hash": "sha256-v75hPw5NJ+mRRcwUzKi2OQtVSVv1hgq6ceAlPQB2kEE="
+      "revision": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
+      "url": "https://github.com/Mic92/nix-index-database/archive/dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5.tar.gz",
+      "hash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4="
     },
     "nixos-hardware": {
       "type": "Git",
@@ -87,9 +87,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "1b418b8f203e49a92f250f8babdd19af1b6f7a7f",
-      "url": "https://github.com/nixos/nixos-hardware/archive/1b418b8f203e49a92f250f8babdd19af1b6f7a7f.tar.gz",
-      "hash": "sha256-2UBK0jdmPANGaeAIoVOZY+hSPB2Gy13ZuZeSxP3vF8k="
+      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
+      "url": "https://github.com/nixos/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
+      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
     },
     "nixpkgs": {
       "type": "Git",
@@ -100,9 +100,9 @@
       },
       "branch": "nixos-unstable",
       "submodules": false,
-      "revision": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
-      "url": "https://github.com/nixos/nixpkgs/archive/3ec636362e1816bc2f0888fa0fa2c69f1bc9e504.tar.gz",
-      "hash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw="
+      "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "url": "https://github.com/nixos/nixpkgs/archive/c555305170f8bdcc9d420912c04cdf3d6d61d08c.tar.gz",
+      "hash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io="
     },
     "qchem": {
       "type": "Git",
@@ -113,9 +113,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b506386aced1fbd9a67173b6eb309b8f83a12078",
-      "url": "https://github.com/Nix-QChem/NixOS-QChem/archive/b506386aced1fbd9a67173b6eb309b8f83a12078.tar.gz",
-      "hash": "sha256-sWSv/edLJZAEx3lWj7TpR2NIKDuf25loMwv1Og+AqNs="
+      "revision": "a5897a533dd2ba3f66ef9e24beaa95b02568d4de",
+      "url": "https://github.com/Nix-QChem/NixOS-QChem/archive/a5897a533dd2ba3f66ef9e24beaa95b02568d4de.tar.gz",
+      "hash": "sha256-dtpzB5AvM7yd9SrcbZQdcwA+0d2Dl6EPNPNS76cjFJE="
     },
     "quadlet-nix": {
       "type": "Git",
@@ -126,16 +126,16 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "db3af9df6943692c78cf9a05e3bfeb7d82e94cf3",
-      "url": "https://github.com/SEIAROTg/quadlet-nix/archive/db3af9df6943692c78cf9a05e3bfeb7d82e94cf3.tar.gz",
-      "hash": "sha256-G/priWdc/7y1Fogok9rn6WS4KhbYpTr2B2PwSMt3ekA="
+      "revision": "07e4bc60fa9a5872da69f86d1d57b474a086d6dd",
+      "url": "https://github.com/SEIAROTg/quadlet-nix/archive/07e4bc60fa9a5872da69f86d1d57b474a086d6dd.tar.gz",
+      "hash": "sha256-+MfKGbBtZ2Khe6qx1ePVxtDdh190sM25U64pBXRDXOM="
     },
     "stable": {
       "type": "Channel",
-      "name": "nixos-26.05",
+      "name": "nixos-26.11",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.12658.1f607aa79b63/nixexprs.tar.xz",
-      "hash": "sha256-v+CWvNPgAsxoqWDWmkjhh3qwZiE/oGkhXT+QH79yg2o="
+      "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.xz",
+      "hash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E="
     }
   },
   "version": 8
