@@ -17,7 +17,7 @@ in
   boot.initrd.kernelModules = [ ];
   boot.kernelPackages = pkgs.linuxKernel.packages.linux_xanmod_stable;
   boot.kernelParams = [ "amd_iommu=on" ];
-  boot.kernelModules = [ "kvm-amd" "coretemp" "zenpower" "sg" ];
+  boot.kernelModules = [ "kvm-amd" "coretemp" "zenpower" "sg" "ntsync" ];
   boot.extraModulePackages = [ ];
   boot.extraModprobeConfig = ''
     options kvm ignore_msrs=1 report_ignored_msrs=0
