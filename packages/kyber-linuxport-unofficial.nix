@@ -19,6 +19,8 @@ in
 appimageTools.wrapType2 {
   inherit pname version src;
 
+  multiArch = true;
+
   extraPkgs = pkgs: with pkgs; [
     gtk3
     fuse
@@ -34,10 +36,19 @@ appimageTools.wrapType2 {
     gamemode
     gamemode.lib
     python3
-    umu-launcher
   ];
 
-    extraInstallCommands = ''
+  multiPkgs = pkgs: (
+    appimageTools.defaultFhsEnvArgs.multiPkgs pkgs
+  ) ++ (
+    with pkgs; [
+      glibc
+      zlib
+      stdenv.cc.cc.lib
+    ]
+  );
+
+  extraInstallCommands = ''
     install -m 444 -D ${appimageContents}/*.desktop $out/share/applications/${pname}.desktop
     sed -i 's|^Exec=.*|Exec=${pname} %u|' $out/share/applications/${pname}.desktop
 
