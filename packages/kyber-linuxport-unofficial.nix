@@ -5,11 +5,11 @@
 
 let
   pname = "kyber-linuxport-unofficial";
-  version = "7.0.6-beta10"; # Check GitHub releases for the latest tag
+  version = "7.0.7-beta10"; # Check GitHub releases for the latest tag
 
   src = fetchurl {
     url = "https://github.com/simonlinuxcraft/kyber-linuxport-unofficial/releases/download/v${version}/KyberLinuxPort-x86_64.AppImage";
-    hash = "sha256-UOnI8S/JOZhw64GuZ/u4sRvxvo4YBofz5ygCaUJZDJU=";
+    hash = "sha256-+c2oEy5qm/E6QUVYmiDUFGb35AS7ufw+UjV6dwcZy3E=";
   };
 
   appimageContents = appimageTools.extract {
@@ -35,15 +35,6 @@ appimageTools.wrapType2 {
     gamemode.lib
     python3
     umu-launcher
-
-    # curl
-    # ffmpeg
-    # glib
-    # libarchive
-    # libepoxy
-    # libsecret
-    # mpv
-    # zeromq
   ];
 
     extraInstallCommands = ''
